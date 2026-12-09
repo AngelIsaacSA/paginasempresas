@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Páginas de empresas</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f4f5f7;
+    color: #1f2328;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px;
+  }
+  h1 { margin: 0 0 8px; font-size: 2rem; }
+  p.sub { margin: 0 0 32px; color: #59636e; }
+  ul { list-style: none; padding: 0; margin: 0; width: 100%; max-width: 520px; display: grid; gap: 12px; }
+  a {
+    display: block;
+    background: #fff;
+    border: 1px solid #d1d9e0;
+    border-radius: 10px;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color .15s, transform .15s;
+  }
+  a:hover { border-color: #0969da; transform: translateY(-2px); }
+  a strong { display: block; font-size: 1.1rem; margin-bottom: 4px; }
+  a span { color: #59636e; font-size: .95rem; }
+</style>
+</head>
+<body>
+  <h1>Páginas de empresas</h1>
+  <p class="sub">Selecciona un sitio para verlo</p>
+  <ul>
+    <li><a href="mivecino/"><strong>Domisuper Mi Vecino</strong><span>Tienda de barrio · incluye página de pedidos de barbacoa</span></a></li>
+    <li><a href="tacos-las-aduanas/"><strong>Tacos Las Aduanas</strong><span>Taquería</span></a></li>
+    <li><a href="aby/"><strong>Aby</strong><span>Tienda de conveniencia</span></a></li>
+    <li><a href="barberia/"><strong>Barbería</strong><span>Cortes y barba</span></a></li>
+    <li><a href="lavanderia/"><strong>Lavandería</strong><span>Lavado, secado y planchado</span></a></li>
+  </ul>
+</body>
+</html>
